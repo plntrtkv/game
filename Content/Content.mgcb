@@ -1,0 +1,16 @@
+#-----------------------------
+# MonoGame Content Builder
+#-----------------------------
+
+/outputDir:bin/$(Platform)/$(Configuration)
+/intermediateDir:obj/$(Platform)/$(Configuration)
+
+#begin Fonts/DefaultFont.spritefont
+/importer:MonoGame.Content.Builder.Formats.FontDescriptionImporter
+/processor:MonoGame.Content.Builder.Processors.FontDescriptionProcessor
+/build:Fonts/DefaultFont.spritefont
+
+#begin Audio/background.wav
+/importer:WavImporter
+/processor:SongProcessor
+/build:Audio/background.wav
